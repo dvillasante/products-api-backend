@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DAL/DAL.csproj" Id="b88f5a6f-d20f-4437-8188-3811192da4d3" />
+  <Project Path="Models/Models.csproj" Id="c7c14542-7486-43c8-8d22-d6dd80830c11" />
+  <Project Path="ProductApi/ProductApi.csproj" />
+  <Project Path="Services/Services.csproj" Id="8ce859ee-cbd9-4e73-b782-2c0e972d3f8a" />
+</Solution>

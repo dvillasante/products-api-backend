@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.csproj.user
+*.pdb
+*.cache
+*.vspscc
+*.vssscc
+*.dbmdl
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rchive/
+*.dll
+*.exe
+
+# Packages
+packages/
+*.nupkg
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.docstates
+
+# Environment
+appsettings.Development.json
+secrets.json
